@@ -12,6 +12,7 @@ import appConfig from './config/app.config.js';
 import jwtConfig from './config/jwt.config.js';
 import { ThrottlerModule } from '@nestjs/throttler';
 import { PaymentsModule } from './modules/payments/payments.module.js';
+import { CartModule } from './modules/cart/cart.module.js';
 
 @Module({
   imports: [
@@ -34,6 +35,7 @@ import { PaymentsModule } from './modules/payments/payments.module.js';
     ProductsModule,
     OrdersModule,
     PaymentsModule,
+    CartModule,
   ],
   controllers: [AppController],
   providers: [AppService],

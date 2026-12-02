@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common';
-import { PaymentRepository } from './payments.repository';
-import { CreatePaymentDto } from './dto/create-payment.dto';
+import { PaymentRepository } from './payments.repository.js';
+import { CreatePaymentDto } from './dto/create-payment.dto.js';
 import {
   CreatePaymentResponseApiDto,
   PaymentResponseApiDto,

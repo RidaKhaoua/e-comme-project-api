@@ -149,9 +149,9 @@ model OrderItems {
 
 model Cart {
   id         String     @id @default(uuid())
-  userId     String
+  userId     String?
   sessionId  String?    @unique
-  user       User       @relation(fields: [userId], references: [id]) // cart has one user
+  user       User?       @relation(fields: [userId], references: [id]) // cart has one user
   checkedOut Boolean    @default(false)
   isArchived Boolean?   @default(false)
   cartItems  CartItem[] // cart has one to many cart items
